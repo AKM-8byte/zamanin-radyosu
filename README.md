@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # Zamanın Radyosu
 
 Saatten ve tarihten üretilen, sürekli çalan ambient müzik.
